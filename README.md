@@ -14,7 +14,7 @@ Bot sederhana untuk memforward berita dari channel Telegram ke grup WhatsApp men
 Clone repository:
 
 ```bash
-git clone https://github.com/yourusername/telegram-rss-wa-bot.git
+git clone https://github.com/waxndaxn/bot-repost-telegram to wa.git
 cd telegram-rss-wa-bot
 ```
 
